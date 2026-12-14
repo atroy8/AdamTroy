@@ -1,0 +1,4 @@
+Babel Protocol web build
+Source: Adam's Claude artifact "Babel Protocol", version 1797171950-4c23 (Dec 13, 2026), the build with the core-room vivarium and the lab fix
+Files: index.html, 6 fonts, 154 voice clips (voice/01.mp3 to voice/154.mp3), copied unchanged
+To update: copy the newer artifact files over this folder
