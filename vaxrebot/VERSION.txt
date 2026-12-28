@@ -1,4 +1,4 @@
 Galactic Outbreak (VAXrebot) web build
-Source: github.com/atroy8/VAXrebot, branch claude/project-thread-wpg1fx (nightly/2026-12-12 plus Round 76), commit 8ee68c7 (Round 76, Dec 14, 2026)
+Source: github.com/atroy8/VAXrebot, main at merge commit b0c9a78 (PR #64, nightly rounds 79 to 90, Round 90 dated Dec 28, 2026)
 Built with: npm ci && npx vite build --base=./ (copy of dist/)
 To update: build the newer VAXrebot commit and replace this folder with its dist/ output.
